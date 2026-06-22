@@ -1,0 +1,14 @@
+# Binário da ferramenta (re-baixado pelo install.sh)
+ch57x-keyboard-tool
+ch57x-keyboard-tool.exe
+
+# Downloads / artefatos
+*.tar.gz
+*.zip
+temp/
+
+# Config local do Claude Code
+.claude/
+
+# macOS
+.DS_Store
