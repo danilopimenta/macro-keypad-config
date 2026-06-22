@@ -1,0 +1,65 @@
+# ============================================================
+# Config do macro keypad 12 teclas + 2 knobs (VID 0x1189 / PID 0x8842)
+# Ferramenta: ch57x-keyboard-tool
+#
+# Layout fisico (orientacao normal: teclas a esquerda, knobs a direita):
+#
+#   [ 1 ][ 2 ][ 3 ][ 4 ]        (KNOB 1)
+#   [ 5 ][ 6 ][ 7 ][ 8 ]
+#   [ 9 ][10 ][11 ][12 ]        (KNOB 2)
+#
+# O botao na LATERAL troca entre as 3 camadas (layers).
+# ============================================================
+
+orientation: normal
+rows: 3
+columns: 4
+knobs: 2
+
+layers:
+  # ----------------------------------------------------------
+  # CAMADA 1 — Atalhos do dia a dia (funcionam direto no macOS)
+  # ----------------------------------------------------------
+  - buttons:
+      - ["cmd-c",        "cmd-v",        "cmd-x",         "cmd-z"]        # copiar, colar, recortar, desfazer
+      - ["cmd-shift-z",  "cmd-a",        "cmd-f",         "cmd-s"]        # refazer, sel. tudo, buscar, salvar
+      - ["shift",        "ctrl",         "opt",           "cmd"]          # modificadores p/ SEGURAR e combinar com o knob (mesmo device)
+    knobs:
+      - ccw: "left"        # KNOB 1: seta esquerda
+        press: "cmd-equal" # apertar = Zoom IN
+        cw: "right"        # seta direita
+      - ccw: "up"          # KNOB 2: seta cima
+        press: "cmd-minus" # apertar = Zoom OUT
+        cw: "down"         # seta baixo
+
+  # ----------------------------------------------------------
+  # CAMADA 2 — Abrir apps/scripts (manda F13..F24)
+  # Depois voce associa cada F-key a um app no macOS
+  # (Raycast / Atalhos / Karabiner). Veja instrucoes no chat.
+  # ----------------------------------------------------------
+  - buttons:
+      - ["f13", "f14", "f15", "f16"]
+      - ["f17", "f18", "f19", "f20"]
+      - ["f21", "f22", "f23", "f24"]
+    knobs:
+      - ccw: "left"        # KNOB 1: seta esquerda
+        press: "cmd-equal" # apertar = Zoom IN
+        cw: "right"        # seta direita
+      - ccw: "up"          # KNOB 2: seta cima
+        press: "cmd-minus" # apertar = Zoom OUT
+        cw: "down"         # seta baixo
+
+  # ----------------------------------------------------------
+  # CAMADA 3 — Midia + navegacao
+  # ----------------------------------------------------------
+  - buttons:
+      - ["prev",  "play",  "next",  "mute"]
+      - ["home",  "up",    "end",   "pageup"]
+      - ["left",  "down",  "right", "pagedown"]
+    knobs:
+      - ccw: "left"        # KNOB 1: seta esquerda
+        press: "cmd-equal" # apertar = Zoom IN
+        cw: "right"        # seta direita
+      - ccw: "up"          # KNOB 2: seta cima
+        press: "cmd-minus" # apertar = Zoom OUT
+        cw: "down"         # seta baixo
